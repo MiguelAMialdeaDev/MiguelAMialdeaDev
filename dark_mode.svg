@@ -30,17 +30,16 @@
 <text x="334" y="158"><tspan fill="#3ddc84" font-weight="bold">Stack</tspan><tspan fill="#c9d1d9" x="418">Compose · Room · DataStore · WorkManager</tspan></text>
 <text x="334" y="176"><tspan fill="#3ddc84" font-weight="bold">DI.Net</tspan><tspan fill="#c9d1d9" x="418">Hilt · Retrofit · Koin, Ktor (own)</tspan></text>
 <text x="334" y="194"><tspan fill="#3ddc84" font-weight="bold">Arch</tspan><tspan fill="#c9d1d9" x="418">Clean Architecture · MVVM / MVI · multi-module</tspan></text>
-<text x="334" y="212"><tspan fill="#3ddc84" font-weight="bold">Testing</tspan><tspan fill="#c9d1d9" x="418">JUnit 5 · MockK · Turbine · Espresso</tspan></text>
-<text x="334" y="230"><tspan fill="#3ddc84" font-weight="bold">Perf</tspan><tspan fill="#c9d1d9" x="418">Baseline Profiles · Macrobenchmark · R8</tspan></text>
+<text x="334" y="212"><tspan fill="#3ddc84" font-weight="bold">Testing</tspan><tspan fill="#c9d1d9" x="418">JUnit 5 · MockK · Turbine</tspan></text>
+<text x="334" y="230"><tspan fill="#3ddc84" font-weight="bold">Perf</tspan><tspan fill="#c9d1d9" x="418">R8</tspan></text>
 <text x="334" y="248"><tspan fill="#3ddc84" font-weight="bold">Media</tspan><tspan fill="#c9d1d9" x="418">ExoPlayer</tspan></text>
 <text x="334" y="284" fill="#58a6ff" font-weight="bold">─ Highlights ────────────────────────────────────────────</text>
 <text x="334" y="302"><tspan fill="#3ddc84">›</tspan><tspan fill="#c9d1d9"> Drove the JUnit 4 → 5 migration of 3,000+ tests</tspan></text>
 <text x="334" y="320"><tspan fill="#3ddc84">›</tspan><tspan fill="#c9d1d9"> Payments in a core shared by 6 markets</tspan></text>
 <text x="334" y="338"><tspan fill="#3ddc84">›</tspan><tspan fill="#c9d1d9"> ExoPlayer player, the starting point of an internal library</tspan></text>
-<text x="334" y="356"><tspan fill="#3ddc84">›</tspan><tspan fill="#c9d1d9"> POS app a real shop runs daily: 193 tests</tspan></text>
+<text x="334" y="356"><tspan fill="#3ddc84">›</tspan><tspan fill="#c9d1d9"> POS app a real shop runs daily: 300+ tests</tspan></text>
 <text x="334" y="392" fill="#58a6ff" font-weight="bold">─ Contact ───────────────────────────────────────────────</text>
-<text x="334" y="410"><tspan fill="#3ddc84" font-weight="bold">Email</tspan><tspan fill="#c9d1d9" x="418">miguelmialdeamonzo@gmail.com</tspan></text>
-<text x="334" y="428"><tspan fill="#3ddc84" font-weight="bold">LinkedIn</tspan><tspan fill="#c9d1d9" x="418">in/miguel-mialdea-dev</tspan></text>
-<text x="334" y="446"><tspan fill="#3ddc84" font-weight="bold">Web</tspan><tspan fill="#c9d1d9" x="418">miguelmialdea.com</tspan></text>
-<text x="334" y="464"><tspan fill="#3ddc84" font-weight="bold">Location</tspan><tspan fill="#c9d1d9" x="418">Valencia, Spain · open to remote (EU)</tspan></text>
+<text x="334" y="410"><tspan fill="#3ddc84" font-weight="bold">LinkedIn</tspan><tspan fill="#c9d1d9" x="418">in/miguel-mialdea-dev</tspan></text>
+<text x="334" y="428"><tspan fill="#3ddc84" font-weight="bold">Web</tspan><tspan fill="#c9d1d9" x="418">miguelmialdea.com</tspan></text>
+<text x="334" y="446"><tspan fill="#3ddc84" font-weight="bold">Location</tspan><tspan fill="#c9d1d9" x="418">Valencia, Spain · open to remote (EU)</tspan></text>
 </svg>
