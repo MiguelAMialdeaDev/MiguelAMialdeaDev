@@ -1,14 +1,14 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
-    <img src="./light_mode.svg" alt="Miguel Mialdea, Senior Android Engineer. 5+ years shipping Android to production, 3 years on the Santander / Openbank app. Kotlin, Jetpack Compose, Coroutines, Clean Architecture. Based in Valencia, Spain, open to remote roles in the EU." width="100%">
+    <img src="./light_mode.svg" alt="Miguel Mialdea, Senior Android Engineer. 5+ years shipping Android to production, 3.5 years on the Santander / Openbank apps. Kotlin, Jetpack Compose, Coroutines, Clean Architecture. Based in Valencia, Spain, open to remote work from Spain or hybrid in Valencia." width="100%">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/miguel-mialdea-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://miguelmialdea.com"><img src="https://img.shields.io/badge/miguelmialdea.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <img src="https://img.shields.io/badge/Open_to_work-remote_(EU)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Open to work">
+  <img src="https://img.shields.io/badge/Open_to_work-remote_or_hybrid_in_Valencia-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Open to work">
 </p>
 
 ### 📱 Featured projects
@@ -41,6 +41,10 @@
 </table>
 
 ### 🌍 Open source
+
+Merged into [AndroidX Media3](https://github.com/androidx/media) (Google):
+
+* [#3683](https://github.com/androidx/media/pull/3683): the Compose play/pause button now updates when playback is suppressed
 
 Merged into [Home Assistant for Android](https://github.com/home-assistant/android):
 

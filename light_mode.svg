@@ -25,7 +25,7 @@
 <text x="334" y="68"><tspan fill="#1a7f37" font-weight="bold">OS</tspan><tspan fill="#24292f" x="418">Android · Kotlin · Jetpack Compose</tspan></text>
 <text x="334" y="86"><tspan fill="#1a7f37" font-weight="bold">Role</tspan><tspan fill="#24292f" x="418">Senior Android Engineer</tspan></text>
 <text x="334" y="104"><tspan fill="#1a7f37" font-weight="bold">Uptime</tspan><tspan fill="#24292f" x="418">5+ years shipping Android to production</tspan></text>
-<text x="334" y="122"><tspan fill="#1a7f37" font-weight="bold">Host</tspan><tspan fill="#24292f" x="418">Santander / Openbank app (3 yrs, payments)</tspan></text>
+<text x="334" y="122"><tspan fill="#1a7f37" font-weight="bold">Host</tspan><tspan fill="#24292f" x="418">Santander / Openbank (3.5 yrs, payments)</tspan></text>
 <text x="334" y="140"><tspan fill="#1a7f37" font-weight="bold">Kernel</tspan><tspan fill="#24292f" x="418">Kotlin · Coroutines &amp; Flow</tspan></text>
 <text x="334" y="158"><tspan fill="#1a7f37" font-weight="bold">Stack</tspan><tspan fill="#24292f" x="418">Compose · Room · DataStore · WorkManager</tspan></text>
 <text x="334" y="176"><tspan fill="#1a7f37" font-weight="bold">DI.Net</tspan><tspan fill="#24292f" x="418">Hilt · Retrofit · Koin, Ktor (own)</tspan></text>
@@ -41,5 +41,5 @@
 <text x="334" y="392" fill="#0969da" font-weight="bold">─ Contact ───────────────────────────────────────────────</text>
 <text x="334" y="410"><tspan fill="#1a7f37" font-weight="bold">LinkedIn</tspan><tspan fill="#24292f" x="418">in/miguel-mialdea-dev</tspan></text>
 <text x="334" y="428"><tspan fill="#1a7f37" font-weight="bold">Web</tspan><tspan fill="#24292f" x="418">miguelmialdea.com</tspan></text>
-<text x="334" y="446"><tspan fill="#1a7f37" font-weight="bold">Location</tspan><tspan fill="#24292f" x="418">Valencia, Spain · open to remote (EU)</tspan></text>
+<text x="334" y="446"><tspan fill="#1a7f37" font-weight="bold">Location</tspan><tspan fill="#24292f" x="418">Valencia, Spain · remote or hybrid</tspan></text>
 </svg>
